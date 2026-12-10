@@ -1,0 +1,39 @@
+{
+  "name": "researchdesk",
+  "productName": "智研 Research Desk",
+  "version": "0.11.0",
+  "description": "智研 · 文献研究工作台（独立桌面版）",
+  "main": "src/main/main.js",
+  "author": "智研 Research Desk",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win --x64"
+  },
+  "build": {
+    "appId": "local.academic.researchdesk",
+    "productName": "智研ResearchDesk",
+    "directories": { "output": "dist" },
+    "win": {
+      "target": ["nsis"],
+      "signAndEditExecutable": false,
+      "artifactName": "智研ResearchDesk-${version}-安装包.${ext}"
+    },
+    "afterPack": "build/afterPack.js",
+    "nsis": {
+      "installerIcon": "build/icon.ico",
+      "uninstallerIcon": "build/icon.ico",
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "智研 Research Desk"
+    },
+    "files": ["src/**/*", "package.json"]
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "dependencies": {
+    "jszip": "^3.10.1"
+  }
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>智研 · 文献研究工作台</title>
+<link rel="stylesheet" href="workbench.css">
+</head>
+<body>
+<div id="rd-shell" class="rd-app">
+  <aside class="side">
+    <div class="rd20-brand" title="智研 Research Desk"><img src="rd-user-logo.png" alt="研"></div>
+    <nav id="nav" aria-label="研究工作区">
+      <button type="button" data-view="notes" class="nav-button" title="我的笔记" aria-label="我的笔记"><span class="nav-icon"><svg xmlns="http://www.w3.org/2000/svg" class="rd092-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="3" width="16" height="18" rx="3" fill="currentColor" fill-opacity=".10"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span><span class="nav-text">我的笔记</span></button>
+      <button type="button" data-view="matrices" class="nav-button" title="文献矩阵" aria-label="文献矩阵"><span class="nav-icon"><svg xmlns="http://www.w3.org/2000/svg" class="rd092-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="3" fill="currentColor" fill-opacity=".09"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg></span><span class="nav-text">文献矩阵</span></button>
+      <div class="side-rule"></div>
+      <button type="button" data-view="workspace" class="nav-button" title="论文项目与章节" aria-label="论文项目与章节"><span class="nav-icon"><svg xmlns="http://www.w3.org/2000/svg" class="rd092-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5.5 6.5h15v14a2.4 2.4 0 0 1-2.4 2.4H5.4A2.4 2.4 0 0 1 3 20.5v-9.2A2.4 2.4 0 0 1 5.4 9M17 6.5V5.4A2.4 2.4 0 0 0 14.6 3H5.4A2.4 2.4 0 0 0 3 5.4v9.2A2.4 2.4 0 0 0 5.4 17M9 11h8M9 15h5"/></svg></span><span class="nav-text">论文项目与章节</span></button>
+      <button type="button" data-view="library" class="nav-button" title="Zotero 文件夹" aria-label="Zotero 文件夹"><span class="nav-icon"><svg xmlns="http://www.w3.org/2000/svg" class="rd092-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 7a2 2 0 0 1 2-2h4.4l2.1 2.3H19a2 2 0 0 1 2 2V19a1.8 1.8 0 0 1-1.8 1.8H4.8A1.8 1.8 0 0 1 3 19z" fill="currentColor" fill-opacity=".13"/><path d="M3 10h18"/></svg></span><span class="nav-text">Zotero 文件夹</span></button>
+      <button type="button" data-view="ideas" class="nav-button" title="研究线索" aria-label="研究线索"><span class="nav-icon"><svg xmlns="http://www.w3.org/2000/svg" class="rd092-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 16c0-2.5-3-3.5-3-7a7 7 0 0 1 14 0c0 3.5-3 4.5-3 7z" fill="currentColor" fill-opacity=".12"/><path d="M9 19h6M10.5 21h3"/></svg></span><span class="nav-text">研究线索</span></button>
+      <button type="button" data-view="home" class="nav-button" title="研究概览" aria-label="研究概览"><span class="nav-icon"><svg xmlns="http://www.w3.org/2000/svg" class="rd092-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 10.5 12 3.6l8.5 6.9v8.3a1.6 1.6 0 0 1-1.6 1.6H5.1a1.6 1.6 0 0 1-1.6-1.6z" fill="currentColor" fill-opacity=".12"/><path d="M9 20.4v-7h6v7"/></svg></span><span class="nav-text">研究概览</span></button>
+      <div class="side-rule"></div>
+      <button type="button" data-view="fields" class="nav-button" title="模板与条目" aria-label="模板与条目"><span class="nav-icon"><svg xmlns="http://www.w3.org/2000/svg" class="rd092-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 3v18M9 9h12M9 15h12" /><path d="M4 4h4v16H4z" fill="currentColor" fill-opacity=".12" stroke="none"/></svg></span><span class="nav-text">模板与条目</span></button>
+      <button type="button" data-view="data" class="nav-button" title="导出研究资料" aria-label="导出研究资料"><span class="nav-icon"><svg xmlns="http://www.w3.org/2000/svg" class="rd092-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg></span><span class="nav-text">导出研究资料</span></button>
+      <button type="button" data-view="settings" class="nav-button" title="设置" aria-label="设置"><span class="nav-icon"><svg xmlns="http://www.w3.org/2000/svg" class="rd092-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2.3" fill="white"/><circle cx="15" cy="12" r="2.3" fill="white"/><circle cx="10" cy="18" r="2.3" fill="white"/></svg></span><span class="nav-text">设置</span></button>
+    </nav>
+  </aside>
+  <section class="main">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button id="nav-toggle" class="icon-button" type="button" title="展开或收起导航" aria-label="展开或收起导航"><svg xmlns="http://www.w3.org/2000/svg" class="rd092-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M9 4v16M5.5 8h1M5.5 12h1"/></svg></button>
+        <span class="top-context"><strong id="current-title">研究概览</strong></span>
+      </div>
+      <div class="top-actions">
+        <span id="sync-indicator" class="sync-indicator" title="已连接 Zotero">● 已连接</span>
+        <button id="refresh-zotero" type="button" class="button secondary small" title="刷新 Zotero 条目"><svg xmlns="http://www.w3.org/2000/svg" class="rd092-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 8a8 8 0 1 0 .4 7M20 3v5h-5"/></svg> 刷新</button>
+      </div>
+    </header>
+    <div id="rd-undo-strip" class="rd-undo-strip" data-rd-undo-strip="main" hidden="hidden">
+      <span class="rd-undo-message" aria-live="polite"></span>
+      <button type="button" class="button small rd-undo-button" data-action="undo-delete">撤销删除</button>
+      <button type="button" class="button quiet small rd-undo-dismiss" data-action="dismiss-delete-undo" aria-label="关闭撤销提示" title="关闭撤销提示">×</button>
+    </div>
+    <main id="rd-content" class="content"><div class="loading">正在从 Zotero 读取文献资料…</div></main>
+    <footer class="foot"><span id="save-status">研究笔记保存在本地</span></footer>
+  </section>
+  <div id="toast" class="toast" role="status"></div>
+  <div id="rd11-menu-layer"></div>
+</div>
+<div id="modal-root"></div>
+
+<script src="rd-shim.js"></script>
+<script src="engine.js"></script>
+<script src="note-import.js"></script>
+<script src="xlsx-lite.js"></script>
+<script src="template-export.js"></script>
+<script src="workbench.js"></script>
+</body>
+</html>

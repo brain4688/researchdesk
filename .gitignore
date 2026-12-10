@@ -1,0 +1,30 @@
+# ── Node 依赖与构建产物 ──────────────────────────────────────────────
+node_modules/
+dist/
+build/*.log
+
+# ── 运行时数据（含用户个人研究笔记，绝不入库）────────────────────────
+*.json.bak
+researchdesk-research-data.json
+researchdesk-history.json
+researchdesk-library-snapshot.json
+researchdesk-backup-*.json
+
+# ── 自检与调试产物 ───────────────────────────────────────────────────
+selftest-screenshot.png
+shot-*.png
+rd-*.js
+*.tmp
+
+# ── 编辑器与操作系统 ─────────────────────────────────────────────────
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+
+# ── 本地环境配置（可能含令牌）────────────────────────────────────────
+.env
+.env.*
+!.env.example
