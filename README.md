@@ -21,38 +21,77 @@
 
 ---
 
-## 一览
 
-![研究概览](docs/screenshots/dashboard.png)
+## 🖥️ 软件预览
 
-<details>
-<summary><b>更多界面截图</b>（点击展开）</summary>
+<div align="center">
 
-<br>
+<img src="docs/screenshots/dashboard.png" width="100%" alt="Research Desk 工作台">
 
-**文献笔记** — 结构化字段、原文摘录、编辑历史
+*在一个工作台中管理文献、笔记、研究线索与论文项目。*
 
-![文献笔记](docs/screenshots/notes.png)
+</div>
 
-<br>
+## ✨ 核心功能
 
-**文献矩阵** — 自定义字段横向对比，Excel 导出
+### 文献对比矩阵
 
-![文献矩阵](docs/screenshots/matrix.png)
+**从逐篇阅读，走向系统性的横向比较。**
 
-<br>
+通过自定义研究字段，对多篇文献的理论、研究方法、
+主要结论进行横向比较，辅助文献综述写作与研究缺口识别。
 
-**Zotero 文件夹** — 保留原始层级，支持阅读状态
+![文献对比矩阵](docs/screenshots/matrix.png)
 
-![Zotero 文件夹](docs/screenshots/library.png)
+支持筛选、排序、转置、自定义字段及 Excel 导出。
 
-<br>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**论文项目与章节** — 自建章节树，与文献双向关联
+### 结构化文献笔记
 
-![论文项目与章节](docs/screenshots/workspace.png)
+将阅读过程中的研究问题、方法、结论与摘录
+沉淀为可复用的研究资料。
 
-</details>
+<img src="docs/screenshots/notes.png" width="100%">
+
+</td>
+<td width="50%" valign="top">
+
+### 论文项目管理
+
+建立论文章节框架，关联文献与研究笔记，
+连接文献阅读与论文写作。
+
+<img src="docs/screenshots/workspace.png" width="100%">
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### Zotero 文献管理
+
+读取 Zotero 文献题录及文件夹层级，
+保留原有文献组织结构。
+
+<img src="docs/screenshots/library.png" width="100%">
+
+</td>
+<td valign="top">
+
+### 本地研究工作台
+
+- 看板式研究线索
+- 自定义笔记模板
+- 本地数据存储
+- JSON 备份与恢复
+- Excel 研究资料导出
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -69,6 +108,32 @@
 两者共用同一套数据格式。独立版首次启动会**只读复制**插件版已有数据，原文件不改动。
 
 ---
+
+
+## 为什么选择 Research Desk？
+
+Zotero 帮助你管理文献，而 Research Desk
+帮助你将读过的文献转化为可积累、可比较、可复用的研究知识。
+
+| 科研中的常见困扰 | Research Desk 的解决方式 |
+|---|---|
+| 读过很多论文，却记不住核心内容 | 结构化文献笔记 |
+| 文献笔记缺少统一的分析框架 | 自定义研究模板 |
+| 难以比较不同论文的理论与方法 | 多维文献对比矩阵 |
+| 写综述时不得不重新阅读论文 | 矩阵比较与研究资料导出 |
+| 研究灵感和想法分散 | 研究线索管理 |
+| 阅读与论文写作相互脱节 | 论文项目与文献关联 |
+
+## 科研工作流程
+
+```mermaid
+flowchart LR
+    A[Zotero 文献库] --> B[结构化阅读]
+    B --> C[文献对比矩阵]
+    C --> D[研究线索]
+    D --> E[论文项目]
+    E --> F[研究资料导出]
+```
 
 ## 核心功能
 
