@@ -266,7 +266,12 @@ async function runViewTest() {
       if (process.argv.includes("--shots")) {
         const page = await win.webContents.capturePage();
         const fsx = require("node:fs");
-        fsx.writeFileSync(path.join(storage.dir(), "shot-" + view + ".png"), page.toPNG());
+        const dirArg = process.argv.indexOf("--shots-dir");
+        const outDir = dirArg >= 0 && process.argv[dirArg + 1]
+          ? process.argv[dirArg + 1]
+          : storage.dir();
+        fsx.mkdirSync(outDir, { recursive: true });
+        fsx.writeFileSync(path.join(outDir, "shot-" + view + ".png"), page.toPNG());
       }
     }
 

@@ -1,77 +1,108 @@
+<div align="center">
+
 # 智研 Research Desk
 
-面向文献综述写作的文献研究工作台，提供两种形态：
+**让文献阅读有积累，让研究比较有依据。**
 
-| | **独立桌面版**（推荐） | **Zotero 插件版** |
+面向文献综述写作的本地工作台。管理文献笔记、横向对比矩阵、论文章节与研究线索——数据全部保存在本地。
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-lightgrey.svg)](https://github.com/brain4688/researchdesk/releases)
+[![Electron](https://img.shields.io/badge/Electron-33-47848F.svg)](https://www.electronjs.org/)
+[![Release](https://img.shields.io/badge/Release-v0.11.0-green.svg)](https://github.com/brain4688/researchdesk/releases/tag/v0.11.0)
+
+[下载桌面版](https://github.com/brain4688/researchdesk/releases) · [Zotero 插件版](https://github.com/brain4688/researchdesk/releases) · [使用指南](USAGE.md)
+
+</div>
+
+---
+
+## 一览
+
+![研究概览](docs/screenshots/dashboard.png)
+
+<details>
+<summary><b>更多界面截图</b>（点击展开）</summary>
+
+<br>
+
+**文献笔记** — 结构化字段、原文摘录、编辑历史
+
+![文献笔记](docs/screenshots/notes.png)
+
+<br>
+
+**文献矩阵** — 自定义字段横向对比，Excel 导出
+
+![文献矩阵](docs/screenshots/matrix.png)
+
+<br>
+
+**Zotero 文件夹** — 保留原始层级，支持阅读状态
+
+![Zotero 文件夹](docs/screenshots/library.png)
+
+<br>
+
+**论文项目与章节** — 自建章节树，与文献双向关联
+
+![论文项目与章节](docs/screenshots/workspace.png)
+
+</details>
+
+---
+
+## 两个版本
+
+| | 独立桌面版 | Zotero 插件版 |
 |---|---|---|
-| 版本 | v0.11.0 | v0.10.2 |
+| 版本 | **v0.11.0** | v0.10.2 |
 | 运行方式 | 独立 Electron 应用 | 依附 Zotero 7–10 |
-| 题录来源 | Zotero 本地 API + 离线快照 | Zotero 内部接口 |
-| Zotero 需运行 | 否（离线快照可读，题录不更新） | 是 |
-| PDF 摘录/批注导入 | 不支持 | 支持 |
+| Zotero 需运行 | 否（用离线快照，题录不更新） | 是 |
+| PDF 摘录 / 批注导入 | 不支持 | 支持 |
 | 数据位置 | 应用数据目录 | Zotero 配置目录 |
 
-两者共用同一套研究数据格式。独立版首次启动会**只读复制**插件版已有数据，原文件不改动。
-
-两个版本均在 [Releases](https://github.com/brain4688/researchdesk/releases) 页面下载。
-
-## 功能
-
-- **文献清单**：读取题录，保留文件夹层级与阅读状态
-- **文献笔记**：结构化笔记模板、原文摘录、分析字段
-- **文献矩阵**：按自定义字段横向比较多篇文献，支持 Excel 导出
-- **论文项目与章节**：自建项目、章节树与章节笔记，可与文献双向关联
-- **研究线索**：看板式记录研究想法与分歧
-- **模板与条目**：自定义笔记模板与分析条目
-- **导出研究资料**：Excel / JSON 备份，支持从备份恢复
-
-插件版额外支持 Zotero 阅读器选区摘录与批注导入；独立版提供手动录入摘录作为替代。
+两者共用同一套数据格式。独立版首次启动会**只读复制**插件版已有数据，原文件不改动。
 
 ---
 
-## 独立桌面版
+## 核心功能
 
-### 安装
+- 文献笔记：结构化分析字段、原文摘录、笔记模板、编辑历史与一键撤销
+- 文献矩阵：动态范围、筛选、排序、转置、区域粘贴，Excel 导出
+- 论文项目：多级章节树、章节笔记、文献双向关联
+- 研究线索：看板式记录想法与分歧
+- 数据主权：全部本地存储，JSON 备份可完整恢复
 
-从 [Releases](https://github.com/brain4688/researchdesk/releases) 下载 `智研ResearchDesk-*-安装包.exe`，双击安装。安装程序会自动创建桌面与开始菜单快捷方式。
-
-### 配置 Zotero（一次性）
-
-应用通过 Zotero 的本地 HTTP API 读取题录，需要先在 Zotero 中开启：
-
-> 编辑 → 设置 → 高级 → 勾选「允许其他应用与 Zotero 通信」
-
-使用时 **Zotero 最好保持运行**。若未运行，应用会提示"未连接 Zotero"并改用上次的题录快照——笔记读写不受影响，但题录不会更新。
-
-### 数据位置
-
-首次启动会从 Zotero 配置目录只读复制已有研究数据（若你曾使用插件版）。之后数据保存在：
-
-```
-C:\Users\<用户名>\AppData\Roaming\智研 Research Desk\
-```
-
-建议定期使用「导出研究资料 → 备份 JSON」进行备份。
+插件版额外支持 Zotero 阅读器选区摘录与批注导入；独立版以手动录入摘录替代。
 
 ---
 
-## Zotero 插件版
+## 快速开始
 
-### 安装
+### 独立桌面版
 
-从 [Releases](https://github.com/brain4688/researchdesk/releases) 下载 `ResearchDesk_v0_10_2-GitHub版.xpi`，**不要解压**。
+1. 从 [Releases](https://github.com/brain4688/researchdesk/releases) 下载 `智研ResearchDesk-*-安装包.exe`
+2. 双击安装（自动创建桌面与开始菜单快捷方式）
+3. 在 Zotero 中开启本地 API：**编辑 → 设置 → 高级 → 勾选「允许其他应用与 Zotero 通信」**
 
-1. Zotero → 工具 → 插件（Plugins）→ 齿轮图标 → 从文件安装插件
-2. 按提示重启 Zotero
-3. 从智研入口打开工作台
+Zotero 未运行时应用会自动改用上次的题录快照，笔记照常读写。
 
-兼容范围：Zotero 7.0–10.x（清单声明，未在全部版本实机验证）。Zotero 6 与 11 不在范围内。
+数据保存在 `C:\Users\<用户名>\AppData\Roaming\智研 Research Desk\`，建议定期用「导出研究资料 → 备份 JSON」备份。
 
-该 XPI 已移除原清单中指向无效域名的 `update_url`，避免 Zotero 检查更新时报错。覆盖安装旧版前，请先导出完整 JSON 备份。
+### Zotero 插件版
+
+1. 从 [Releases](https://github.com/brain4688/researchdesk/releases) 下载 `ResearchDesk_v0_10_2-GitHub版.xpi`（不要解压）
+2. Zotero → 工具 → 插件 → 齿轮图标 → 从文件安装插件
+3. 重启 Zotero，从智研入口打开工作台
+
+兼容 Zotero 7.0–10.x。该 XPI 已移除原清单中指向无效域名的 `update_url`，避免检查更新时报错。
+
+完整说明见 [USAGE.md](USAGE.md)。
 
 ---
 
-## 从源码运行
+## 从源码构建
 
 需要 Node.js 20+（推荐 22 LTS）。
 
@@ -79,58 +110,50 @@ C:\Users\<用户名>\AppData\Roaming\智研 Research Desk\
 git clone https://github.com/brain4688/researchdesk.git
 cd researchdesk
 npm install
-npm start
+npm start          # 开发运行
+npm run dist       # 打包 Windows 安装包
 ```
 
-打包 Windows 安装包：
+打包产物在 `dist/`。`build/afterPack.js` 会在打包时调用 `build/tools/rcedit-x64.exe` 为 exe 注入图标（该工具来自 electron-builder 的 winCodeSign 缓存，随仓库附带）。
+
+自检命令：
 
 ```bash
-npm run dist
-```
-
-产物位于 `dist/`。打包脚本通过 `build/afterPack.js` 调用 `build/tools/rcedit-x64.exe` 为 exe 注入图标。该工具来自 electron-builder 的 winCodeSign 缓存，随仓库附带以确保开箱可用。
-
-### 自检模式
-
-```bash
-npx electron . --selftest          # 启动并检查数据加载
-npx electron . --selftest-views    # 逐视图渲染验证并截图
+npx electron . --selftest          # 数据加载检查
+npx electron . --selftest-views    # 逐视图渲染验证
 ```
 
 ---
 
 ## 技术架构
 
-| 层 | 技术 | 说明 |
-|---|---|---|
-| 主进程 | Electron 33 | 窗口生命周期、IPC、文件系统、原生对话框 |
-| 题录适配 | 本地 HTTP API | `localhost:23119/api/users/0`，无需鉴权 |
-| 渲染层 | 原生 JS + CSS | 沿用插件版代码，通过 `rd-shim.js` 桥接平台能力 |
-| 表格导出 | JSZip | 生成 xlsx，不依赖 Office |
-| 数据存储 | JSON 文件 | `researchdesk-research-data.json` + `researchdesk-history.json` |
-
-### 目录结构
+| 层 | 技术 |
+|---|---|
+| 主进程 | Electron 33、Node.js IPC、原生对话框 |
+| 题录适配 | Zotero 本地 HTTP API（`localhost:23119`） |
+| 渲染层 | 原生 JS + CSS，经 `rd-shim.js` 桥接平台能力 |
+| 表格导出 | JSZip（xlsx） |
+| 数据存储 | JSON 文件 |
 
 ```
 src/
-├── main/          主进程：窗口、IPC、存储、题录适配器、API 客户端
-├── preload/       contextBridge 安全桥接层
-└── renderer/      渲染层：界面、引擎、导入导出、平台垫片
-build/
-├── afterPack.js   打包后图标注入钩子
-├── icon.ico/png   应用图标
-└── tools/         rcedit 工具
+├── main/       窗口、IPC、存储、题录适配器
+├── preload/    contextBridge 安全桥接
+└── renderer/   界面、引擎、导入导出、平台垫片
+build/          图标与打包钩子
+docs/screenshots/  界面截图
 ```
 
-本仓库只包含独立版源码。插件版以编译好的 XPI 形式在 Releases 提供，不再维护插件版源码。
+本仓库只包含独立版源码；插件版以编译好的 XPI 形式在 Releases 提供。
+
+---
 
 ## 已知限制
 
-- 独立版题录依赖 Zotero 本地 API；离线快照只能提供上次成功读取的内容
-- 独立版不支持 PDF 阅读与批注导入，摘录需手动录入
-- Windows 下 exe 图标需通过 `afterPack` 注入，因为 electron-builder 的资源编辑功能在部分权限受限环境无法工作
+- 独立版题录依赖 Zotero 本地 API；离线快照只反映上次成功读取时的内容
+- 独立版不支持 PDF 阅读与批注导入
 - 仅在 Windows 10/11 x64 上验证
 
 ## 许可
 
-[MIT](LICENSE)
+[MIT](LICENSE) © 2026 Ziyu
