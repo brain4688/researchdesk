@@ -1,4 +1,6 @@
 <div align="center">
+  <img src="docs/screenshots/banner.png" width="100%" alt="智研 Research Desk">
+</div>
 
 <img src="docs/screenshots/logo.png"
      alt="Research Desk Logo"
