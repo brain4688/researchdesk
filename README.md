@@ -1,25 +1,31 @@
+
 <div align="center">
-  <img src="docs/screenshots/banner.png" width="100%" alt="智研 Research Desk">
-</div>
 
-<img src="docs/screenshots/logo.png"
-     alt="Research Desk Logo"
-     width="100">
-     
-# 智研 Research Desk
+<img src="docs/screenshots/banner.png" width="100%" alt="智研 Research Desk">
 
-**让文献阅读有积累，让研究比较有依据。**
+<br>
 
-面向文献综述写作的本地工作台。管理文献笔记、横向对比矩阵、论文章节与研究线索——数据全部保存在本地。
+<img src="docs/screenshots/logo.png" width="80" alt="Research Desk Logo">
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-lightgrey.svg)](https://github.com/brain4688/researchdesk/releases)
-[![Electron](https://img.shields.io/badge/Electron-33-47848F.svg)](https://www.electronjs.org/)
-[![Release](https://img.shields.io/badge/Release-v0.11.0-green.svg)](https://github.com/brain4688/researchdesk/releases/tag/v0.11.0)
+<h1>智研研究台</h1>
 
-[下载桌面版](https://github.com/brain4688/researchdesk/releases) · [Zotero 插件版](https://github.com/brain4688/researchdesk/releases) · [使用指南](USAGE.md)
+<p><strong>让文献阅读有积累，让研究比较有依据。</strong></p>
 
-</div>
+<p>
+面向文献综述写作的本地工作台。<br>
+结构化文献笔记 · 文献对比矩阵 · 论文项目 · 研究线索<br>
+所有研究数据均保存在本地。
+</p>
+
+<p>
+<a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg"></a>
+<a href="https://github.com/brain4688/researchdesk/releases"><img src="https://img.shields.io/badge/Platform-Windows%2010%2F11-lightgrey.svg"></a>
+<a href="https://www.electronjs.org/"><img src="https://img.shields.io/badge/Electron-33-47848F.svg"></a>
+<a href="https://github.com/brain4688/researchdesk/releases"><img src="https://img.shields.io/github/v/release/brain4688/researchdesk?color=green"></a>
+</p>
+
+<p>
+<a href="https://github.com/brain4688/researchdesk/releases"><img src="https://img.shields.io/badge/下载桌面版-Windows-246B91?style=for-the-badge&logo=windows&logoColor
 
 ---
 
