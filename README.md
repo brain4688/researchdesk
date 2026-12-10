@@ -1,5 +1,9 @@
 <div align="center">
 
+<img src="docs/screenshots/logo.png"
+     alt="Research Desk Logo"
+     width="100">
+     
 # 智研 Research Desk
 
 **让文献阅读有积累，让研究比较有依据。**
