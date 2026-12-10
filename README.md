@@ -17,7 +17,7 @@
 
 ### 1. 下载安装
 
-从 [Releases](../../releases) 下载 `智研ResearchDesk-*-安装包.exe`，双击安装。安装程序会自动创建桌面与开始菜单快捷方式。
+从 [Releases](https://github.com/brain4688/researchdesk/releases) 下载 `智研ResearchDesk-*-安装包.exe`，双击安装。安装程序会自动创建桌面与开始菜单快捷方式。
 
 ### 2. 配置 Zotero（一次性）
 
@@ -42,7 +42,7 @@ C:\Users\<用户名>\AppData\Roaming\智研 Research Desk\
 需要 Node.js 20+（推荐 22 LTS）。
 
 ```bash
-git clone https://github.com/<你的用户名>/researchdesk.git
+git clone https://github.com/brain4688/researchdesk.git
 cd researchdesk
 npm install
 npm start
